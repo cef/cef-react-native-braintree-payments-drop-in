@@ -12,7 +12,7 @@ buildscript {
 apply plugin: 'com.android.library'
 
 android {
-    compileSdkVersion 33
+    compileSdkVersion 37
     buildToolsVersion '33.0.1'
 
     defaultConfig {
